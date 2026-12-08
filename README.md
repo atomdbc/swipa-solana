@@ -2,6 +2,8 @@
 
 One Up or Down call on a live Bitcoin round, paid in USDC from your own Solana wallet. If you're right, the winnings go back to that wallet.
 
+<img src="docs/trade-screen-light.jpg" alt="Swipa trade screen: a live 5-minute Bitcoin round, the price to beat, and one-tap Up or Down" width="320">
+
 Swipa already runs as a Telegram app for Nigerian traders making five-minute Bitcoin calls on Polymarket. Many of them come from offshore "binary options" brokers that hold the money, set the price and decide when a withdrawal goes through. This build moves the core Swipa flow onto Solana:
 
 - **Your wallet, not our account.** You connect Phantom or Solflare and sign every trade. Swipa holds no keys and no balances.
